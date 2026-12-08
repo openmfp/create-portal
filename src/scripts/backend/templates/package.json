@@ -16,7 +16,7 @@
     "@nestjs/core": "^11.1.9",
     "@nestjs/platform-express": "^11.1.9",
     "@nestjs/serve-static": "^5.0.4",
-    "@openmfp/portal-server-lib": "^0.166.2",
+    "@openmfp/portal-server-lib": "^0.166.4",
     "dotenv": "^18.0.10",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1"
