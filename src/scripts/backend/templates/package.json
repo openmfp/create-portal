@@ -31,7 +31,7 @@
   "type": "module",
   "overrides": {
     "@nestjs/cli": {
-      "glob": "14.0.6"
+      "glob": "14.0.7"
     },
     "multer": "2.5.0"
   }
